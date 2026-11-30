@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover dishes from around the world with Dishcovery. Explore cuisines, find recipes, and learn to cook something new.">
+  <title>Dishcovery | Discover the World, One Dish at a Time</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/explore.css">
+  <script src="js/explore.js" defer></script>
+  <script src="js/recipe-details.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="explore.html" aria-label="Dishcovery home">
+      <span class="brand-mark">D</span>
+      <span>Dishcovery</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#explore">Explore</a>
+      <a class="nav-link" href="#cuisines">Cuisines</a>
+      <a class="nav-link" href="#about">About</a>
+    </nav>
+    <a class="header-cta" href="#explore">Find a dish <span aria-hidden="true">↗</span></a>
+    <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A world of flavor awaits</p>
+        <h1>Discover the world,<br><em>one dish at a time.</em></h1>
+        <p class="hero-description">Travel through taste. Explore dishes from different cultures, find something new to love, and bring a little more flavor to your table.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#explore">Explore recipes <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#cuisines">Browse cuisines</a>
+        </div>
+        <div class="hero-note"><span class="note-dot"></span> 12 dishes · 6 culinary regions · endless inspiration</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="A colorful table of dishes and fresh ingredients" onerror="this.style.display='none'">
+        </div>
+        <div class="hero-sticker"><span>✳</span><strong>Made for<br>curious eaters</strong></div>
+        <div class="hero-caption">Good food has no borders.</div>
+      </div>
+    </section>
+
+    <section class="intro-strip" id="about">
+      <p><span>01</span> Explore cultures</p>
+      <p><span>02</span> Find new favorites</p>
+      <p><span>03</span> Make it at home</p>
+    </section>
+
+    <section class="explore-section section-shell" id="explore">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Your next favorite is waiting</p>
+          <h2>Explore the table</h2>
+          <p class="section-description">Search by dish or ingredient, then narrow your journey by place and preference.</p>
+        </div>
+        <p class="result-count" id="resultCount" aria-live="polite">Loading dishes...</p>
+      </div>
+
+      <div class="search-panel">
+        <label class="search-box" for="recipeSearch">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input type="search" id="recipeSearch" placeholder="Search dishes or ingredients..." autocomplete="off">
+          <span class="search-hint">Press Enter</span>
+        </label>
+        <div class="filter-grid">
+          <label class="filter-control">
+            <span>Country</span>
+            <select id="countryFilter"><option value="">All countries</option></select>
+          </label>
+          <label class="filter-control">
+            <span>Region</span>
+            <select id="regionFilter"><option value="">All regions</option></select>
+          </label>
+          <label class="filter-control">
+            <span>Cuisine</span>
+            <select id="cuisineFilter"><option value="">All cuisines</option></select>
+          </label>
+          <label class="filter-control">
+            <span>Dietary preference</span>
+            <select id="dietFilter">
+              <option value="">All dietary options</option>
+              <option value="vegetarian">Vegetarian</option>
+              <option value="vegan">Vegan</option>
+              <option value="gluten-free">Gluten-free</option>
+            </select>
+          </label>
+        </div>
+        <div class="filter-footer">
+          <p id="activeFilterText">Showing all dishes</p>
+          <button class="clear-filters" id="clearFilters" type="button">Clear filters <span aria-hidden="true">↺</span></button>
+        </div>
+      </div>
+
+      <div class="recipe-grid" id="recipeGrid" aria-live="polite">
+        <div class="loading-state">Preparing something delicious...</div>
+      </div>
+      <div class="empty-state hidden" id="emptyState">
+        <span class="empty-icon">⌕</span>
+        <h3>No dishes found</h3>
+        <p>Try another search or remove one of your filters.</p>
+        <button class="button button-secondary" id="emptyClearButton" type="button">Clear all filters</button>
+      </div>
+    </section>
+
+    <section class="cuisine-section" id="cuisines">
+      <div class="section-shell cuisine-inner">
+        <div>
+          <p class="eyebrow eyebrow-light">A taste of everywhere</p>
+          <h2>Where will your<br><em>curiosity take you?</em></h2>
+          <p class="cuisine-description">Every cuisine tells a story. Choose a place to start exploring.</p>
+        </div>
+        <div class="cuisine-chips" id="cuisineChips">
+          <button class="cuisine-chip" type="button" data-cuisine="Indian">Indian <span>↗</span></button>
+          <button class="cuisine-chip" type="button" data-cuisine="Italian">Italian <span>↗</span></button>
+          <button class="cuisine-chip" type="button" data-cuisine="Japanese">Japanese <span>↗</span></button>
+          <button class="cuisine-chip" type="button" data-cuisine="Mexican">Mexican <span>↗</span></button>
+          <button class="cuisine-chip" type="button" data-cuisine="Thai">Thai <span>↗</span></button>
+          <button class="cuisine-chip" type="button" data-cuisine="Levantine">Levantine <span>↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-banner section-shell">
+      <div>
+        <p class="eyebrow">Keep exploring</p>
+        <h2>There's always<br><em>something new to savor.</em></h2>
+      </div>
+      <a class="button button-primary" href="#explore">Find your next dish <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#home"><span class="brand-mark">D</span><span>Dishcovery</span></a>
+    <p>Discover the world, one dish at a time.</p>
+    <span>© 2026 Dishcovery · Student project</span>
+  </footer>
+
+  <!-- Recipe details dialog is populated by recipe-details.js -->
+  <dialog class="recipe-dialog" id="recipeDialog" aria-labelledby="detailTitle">
+    <button class="dialog-close" id="closeDialog" type="button" aria-label="Close recipe details">×</button>
+    <div class="dialog-content" id="dialogContent"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
