@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Preferences | Dishcovery</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/explore.css">
+  <link rel="stylesheet" href="css/preferences.css">
+  <script src="js/preferences.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="explore.html" aria-label="Dishcovery home">
+      <span class="brand-mark">D</span>
+      <span>Dishcovery</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link" href="explore.html">Home</a>
+      <a class="nav-link" href="explore.html#explore">Explore</a>
+      <a class="nav-link" href="explore.html#cuisines">Cuisines</a>
+      <a class="nav-link" href="preferences.html">My Preferences</a>
+      <a class="nav-link active" href="favorites.html">Favorites</a>
+    </nav>
+    <a class="header-cta" href="explore.html#explore">Find a dish <span aria-hidden="true">↗</span></a>
+    <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+
+  
+<main class="settings-page">
+
+  <!-- Page introduction -->
+  <section class="settings-intro">
+    <div>
+      <p class="eyebrow">
+        <span class="eyebrow-line"></span>
+        YOUR DISHCOVERY PROFILE
+      </p>
+      <h1>Your food,<em> your preferences.</em></h1>
+      <p>
+        Customize your taste profile to find recipes you'll love.
+      </p>
+    </div>
+  </section>
+
+  <div class="settings-container">
+
+    <!-- Sidebar -->
+    <aside class="settings-sidebar">
+      <p class="sidebar-label">PERSONALIZATION</p>
+
+      <a href="#cuisine-settings" class="settings-nav active">
+        <span>01</span>
+        Cuisine preferences
+      </a>
+
+      <a href="#flavor-settings" class="settings-nav">
+        <span>02</span>
+        Favorite flavors
+      </a>
+
+      <a href="#diet-settings" class="settings-nav">
+        <span>03</span>
+        Dietary preferences
+      </a>
+
+      <a href="#adventure-settings" class="settings-nav">
+        <span>04</span>
+        Food adventurousness
+      </a>
+
+      <p class="sidebar-label sidebar-label-spaced">RECOMMENDATIONS</p>
+
+      <a href="#recommendation-settings" class="settings-nav">
+        <span>05</span>
+        Recommendation settings
+      </a>
+
+    </aside>
+
+    <!-- Settings content -->
+    <div class="settings-content">
+
+      <!-- Cuisine -->
+      <section class="settings-group" id="cuisine-settings">
+        <div class="settings-group-header">
+          <div>
+            <span class="settings-category">01 / TASTE PROFILE</span>
+            <h2>Cuisine preferences</h2>
+            <p>Which parts of the world would you like on your plate?</p>
+          </div>
+        </div>
+
+        <div class="settings-options choice-grid" id="cuisine-options">
+          <label class="choice-option">
+            <input type="checkbox" name="cuisine" value="Indian">
+            <span>Indian</span>
+          </label>
+
+          <label class="choice-option">
+            <input type="checkbox" name="cuisine" value="Italian">
+            <span>Italian</span>
+          </label>
+
+          <label class="choice-option">
+            <input type="checkbox" name="cuisine" value="Japanese">
+            <span>Japanese</span>
+          </label>
+
+          <label class="choice-option">
+            <input type="checkbox" name="cuisine" value="Mexican">
+            <span>Mexican</span>
+          </label>
+
+          <label class="choice-option">
+            <input type="checkbox" name="cuisine" value="Thai">
+            <span>Thai</span>
+          </label>
+
+          <label class="choice-option">
+            <input type="checkbox" name="cuisine" value="Lavantine">
+            <span>Lavantine</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Flavors -->
+      <section class="settings-group" id="flavor-settings">
+        <div class="settings-group-header">
+          <div>
+            <span class="settings-category">02 / FLAVOR PROFILE</span>
+            <h2>Your favorite flavors</h2>
+            <p>Tell us your favorite flavors.</p>
+          </div>
+        </div>
+        <div class="settings-options choice-grid" id="flavor-option">
+            <label class="choice-option">
+                <input type="checkbox" name="cuisine" value="placeholder">
+                <span>placeholder</span>
+            </label>
+        </div>
+      </section>
+
+      <!-- Dietary Preferences -->
+      <section class="settings-group" id="diet-settings">
+        <div class="settings-group-header">
+          <div>
+            <span class="settings-category">03 / DIETARY PROFILE</span>
+            <h2>Dietary preferences</h2>
+            <p>Let us know how you prefer to eat.</p>
+          </div>
+        </div>
+
+        <div class="settings-options choice-grid" id="diet-options">
+
+          <label class="choice-option">
+            <input type="checkbox" name="diet" value="Vegetarian">
+            <span>Vegetarian</span>
+          </label>
+
+          <label class="choice-option">
+            <input type="checkbox" name="diet" value="Vegan">
+            <span>Vegan</span>
+          </label>
+
+          <label class="choice-option">
+            <input type="checkbox" name="diet" value="Gluten-Free">
+            <span>Gluten-free</span>
+          </label>
+
+          <label class="choice-option">
+            <input type="checkbox" name="diet" value="No Restrictions">
+            <span>No restrictions</span>
+          </label>
+
+        </div>
+      </section>
+
+      <!-- Food Adventurousness -->
+      <section class="settings-group" id="adventure-settings">
+      <div class="settings-group-header">
+        <div>
+          <span class="settings-category">04 / DISCOVERY PROFILE</span>
+          <h2>Food adventurousness</h2>
+          <p>How adventurous are you when it comes to trying new foods?</p>
+        </div>
+      </div>
+
+      <div class="choice-options">
+
+        <label class="choice-option">
+          <input type="radio" name="adventurousness" value="Familiar" checked>
+          <span class="adventure-card">
+            <strong>Keep it familiar</strong>
+          </span>
+        </label>
+
+        <label class="choice-option">
+          <input type="radio" name="adventurousness" value="Balanced">
+          <span class="adventure-card">
+            <strong>A little curious</strong>
+          </span>
+        </label>
+
+        <label class="choice-option">
+          <input type="radio" name="adventurousness" value="Adventurous">
+          <span class="adventure-card">
+            <strong>Quite adventurous</strong>
+          </span>
+        </label>
+
+        <label class="choice-option">
+          <input type="radio" name="adventurousness" value="Very Adventurous">
+          <span class="adventure-card">
+            <strong>I'll try anything!</strong>
+          </span>
+        </label>
+
+      </div>
+      </section>
+
+      
+<!-- Recommendation Settings -->
+<section class="settings-group" id="recommendation-settings">
+
+  <div class="settings-group-header">
+    <div>
+      <span class="settings-category">05 / PERSONALIZATION</span>
+      <h2>Recommendation settings</h2>
+      <p>Fine-tune how we choose your next favorite dish.</p>
+    </div>
+  </div>
+
+  <div class="recommendation-settings">
+      <label class="toggle-option">
+        <span>
+          <strong>Prioritize my favorite cuisines</strong>
+          <small>Show more dishes from cuisines I enjoy.</small>
+        </span>
+        <input type="checkbox" id="prioritize-cuisines" checked>
+        <span class="toggle-slider"></span>
+      </label>
+
+      <label class="toggle-option">
+        <span>
+          <strong>Use my recipe ratings</strong>
+          <small>Learn from dishes I've rated in the past.</small>
+        </span>
+        <input type="checkbox" id="use-ratings" checked>
+        <span class="toggle-slider"></span>
+      </label>
+
+      <label class="toggle-option">
+        <span>
+          <strong>Discover new cuisines</strong>
+          <small>Explore dishes outside my usual choices.</small>
+        </span>
+        <input type="checkbox" id="discover-new" checked>
+        <span class="toggle-slider"></span>
+      </label>
+
+      <label class="toggle-option">
+        <span>
+          <strong>Avoid previously disliked recipes</strong>
+          <small>Consider my low-rated dishes.</small>
+        </span>
+        <input type="checkbox" id="avoid-disliked" checked>
+        <span class="toggle-slider"></span>
+      </label>
+
+      <label class="toggle-option">
+        <span>
+          <strong>Include new flavor combinations</strong>
+          <small>Introduce me to flavors I haven't explored.</small>
+        </span>
+        <input type="checkbox" id="new-flavors">
+        <span class="toggle-slider"></span>
+      </label>
+
+  </div>
+</section>
+
+</main>
+
+  <footer class="site-footer">
+    <a href="index.html" class="brand brand-footer">
+      <span class="brand-mark">D</span>
+      <span>Dishcovery</span>
+    </a>
+
+    <p>Discover flavors. Find favorites. Enjoy every bite.</p>
+    <span>© 2026 Dishcovery</span>
+  </footer>
+
+</body>
+</html>
