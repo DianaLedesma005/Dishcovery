@@ -1,6 +1,5 @@
 // =========================================================
 // DISHCOVERY — EXPLORE PAGE
-// Loads the local recipe database and handles search/filters.
 // =========================================================
 
 "use strict";
@@ -151,6 +150,41 @@ function displayRecipes(recipes) {
             tags.appendChild(tagElement);
         });
 
+        // SAVE RECIPE BUTTON, eva this is for you
+        const saveButton = document.createElement("button");
+        saveButton.className = "save-recipe-button";
+        saveButton.type = "button";
+        saveButton.setAttribute("aria-label", `Save ${recipe.name} to favorites`);
+        saveButton.textContent = "♡ Save recipe";
+
+        // FIVE-STAR RATING CONTROL, eva this part is also for you
+        const ratingSection = document.createElement("div");
+        ratingSection.className = "recipe-rating";
+        ratingSection.setAttribute("aria-label", `Rate ${recipe.name} out of five stars`);
+
+        const ratingLabel = document.createElement("span");
+        ratingLabel.className = "rating-label";
+        ratingLabel.textContent = "Your rating";
+
+        const stars = document.createElement("div");
+        stars.className = "rating-stars";
+
+        // Create five individual star buttons.
+        for (let star = 1; star <= 5; star++) {
+            const starButton = document.createElement("button");
+            starButton.className = "rating-star";
+            starButton.type = "button";
+            starButton.textContent = "★";
+            starButton.setAttribute("aria-label", `${star} out of 5 stars`);
+
+            // Intentionally no click handler: rating logic is not part of this module.
+            stars.appendChild(starButton);
+        }
+
+        ratingSection.append(ratingLabel, stars);
+
+        // all the way up until here eva, just marking it down for you lol
+
         const bottom = document.createElement("div");
         bottom.className = "recipe-card-bottom";
 
@@ -169,7 +203,8 @@ function displayRecipes(recipes) {
         });
 
         bottom.append(time, viewButton);
-        body.append(meta, title, description, tags, bottom);
+        // Add the save button and rating section to each recipe card.
+        body.append(meta, title, description, tags, saveButton, ratingSection, bottom);
         card.append(imageWrap, body);
         recipeGrid.appendChild(card);
     });
