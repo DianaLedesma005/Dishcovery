@@ -97,16 +97,18 @@ function filterRecipes() {
     updateActiveFilterText();
 }
 
-// Create recipe cards safely using DOM methods and textContent.
-function displayRecipes(recipes) {
-    recipeGrid.innerHTML = "";
 
-    emptyState.classList.toggle("hidden", recipes.length !== 0);
-    recipeGrid.classList.toggle("hidden", recipes.length === 0);
-
+function displayRecipes(recipes, targetGrid = recipeGrid) {
+    targetGrid.innerHTML = "";
     recipes.forEach(recipe => {
         const card = document.createElement("article");
         card.className = "recipe-card";
+        if (targetGrid === recipeGrid) {
+            emptyState.classList.toggle("hidden", recipes.length !== 0);
+            recipeGrid.classList.toggle("hidden", recipes.length === 0);
+        }
+        //added so the code knows what recipe is actually what.
+        card.dataset.id = recipe.id;
 
         const imageWrap = document.createElement("div");
         imageWrap.className = "recipe-image-wrap";
@@ -154,9 +156,24 @@ function displayRecipes(recipes) {
         const saveButton = document.createElement("button");
         saveButton.className = "save-recipe-button";
         saveButton.type = "button";
-        saveButton.setAttribute("aria-label", `Save ${recipe.name} to favorites`);
-        saveButton.textContent = "♡ Save recipe";
 
+        // Show whether the recipe is already saved.
+        updateFavoriteButton(saveButton, recipe.id);
+
+        // Handle favorite button clicks.
+        saveButton.addEventListener("click", () => {
+            if (isFavorite(recipe.id)) {
+                removeFavorite(recipe.id);
+            } else {
+                saveFavorite(recipe);
+            }
+            updateFavoriteButton(saveButton, recipe.id);
+            // Refresh the Favorites page after removing a recipe.
+            if (window.location.pathname.endsWith("favorites.html")) {
+                window.refreshFavorites();
+            }
+
+        });
         // FIVE-STAR RATING CONTROL, eva this part is also for you
         const ratingSection = document.createElement("div");
         ratingSection.className = "recipe-rating";
@@ -165,7 +182,7 @@ function displayRecipes(recipes) {
         const ratingLabel = document.createElement("span");
         ratingLabel.className = "rating-label";
         ratingLabel.textContent = "Your rating";
-
+ 
         const stars = document.createElement("div");
         stars.className = "rating-stars";
 
@@ -177,11 +194,12 @@ function displayRecipes(recipes) {
             starButton.textContent = "★";
             starButton.setAttribute("aria-label", `${star} out of 5 stars`);
 
-            // Intentionally no click handler: rating logic is not part of this module.
+            // Intentionally no click handler: rating logic is not part of this module. (Find in favorites.js)
             stars.appendChild(starButton);
         }
 
         ratingSection.append(ratingLabel, stars);
+        displayRating(stars, recipe.id);
 
         // all the way up until here eva, just marking it down for you lol
 
@@ -206,7 +224,7 @@ function displayRecipes(recipes) {
         // Add the save button and rating section to each recipe card.
         body.append(meta, title, description, tags, saveButton, ratingSection, bottom);
         card.append(imageWrap, body);
-        recipeGrid.appendChild(card);
+        targetGrid.appendChild(card);
     });
 }
 
@@ -243,13 +261,13 @@ function showToast(message) {
 }
 
 // Event listeners
-searchInput.addEventListener("input", filterRecipes);
+searchInput?.addEventListener("input", filterRecipes);
 [countryFilter, regionFilter, cuisineFilter, dietFilter].forEach(select => {
-    select.addEventListener("change", filterRecipes);
+    select?.addEventListener("change", filterRecipes);
 });
 
-document.getElementById("clearFilters").addEventListener("click", clearFilters);
-document.getElementById("emptyClearButton").addEventListener("click", clearFilters);
+document.getElementById("clearFilters")?.addEventListener("click", clearFilters);
+document.getElementById("emptyClearButton")?.addEventListener("click", clearFilters);
 
 // Cuisine chips set the cuisine dropdown and jump to Explore.
 document.querySelectorAll(".cuisine-chip").forEach(button => {
@@ -276,5 +294,15 @@ mainNav.querySelectorAll("a").forEach(link => {
     });
 });
 
-// Start the application.
-loadRecipes();
+// // Start the application.
+// loadRecipes().then(() => {
+//     window.updateAllRatings();
+// });
+if (recipeGrid) {
+    loadRecipes().then(() => {
+        window.updateAllRatings();
+    });
+}
+
+//widening the scope :)
+window.displayRecipes = displayRecipes;

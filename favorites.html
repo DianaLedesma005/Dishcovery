@@ -11,7 +11,14 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/explore.css">
   <link rel="stylesheet" href="css/favorites.css">
+  <!-- Recipe details dialog is populated by recipe-details.js -->
+  <dialog class="recipe-dialog" id="recipeDialog" aria-labelledby="detailTitle">
+    <button class="dialog-close" id="closeDialog" type="button" aria-label="Close recipe details">×</button>
+    <div class="dialog-content" id="dialogContent"></div>
+  </dialog>
   <script src="js/favorites.js" defer></script>
+  <script src="js/recipe-details.js"></script>
+  <script src="js/explore.js" defer></script>
 </head>
 
 <body>
@@ -39,7 +46,6 @@
             <h2>My favorite dishes</h2>
             <p class="section-description">All the dishes you've saved, gathered in one place. Revisit recipes, find inspiration, and decide what to cook next.</p>
         </div>
-        <p class="result-count" id="favoriteCount" aria-live="polite">0 saved dishes</p>
       </div>
 
       <div class="favorites-toolbar">
@@ -73,8 +79,7 @@
         </label>
 
       </div>
-
-
+      
       <!-- ACTIVE FILTER INFORMATION -->
       <div class="filter-footer">
 
