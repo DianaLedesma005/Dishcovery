@@ -10,9 +10,7 @@ function shuffleRecipes()
         randomRecipeResults.innerHTML = "<p>Recipes are still loading. Please try again.</p>";
         return;
     }
-
     const shuffled = [...recipes].sort(() => Math.random() - 0.5);
-
     window.displayRecipes(shuffled.slice(0, 3),randomRecipeResults);
 }
 
@@ -30,7 +28,6 @@ document.addEventListener("DOMContentLoaded", () =>
     };
 
     if (checkRecipes()) return;
-
     const interval = setInterval(() => 
     {
         if (checkRecipes()) 
