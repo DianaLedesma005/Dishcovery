@@ -27,23 +27,32 @@ async function loadRecipes() {
         }
 
         allRecipes = await response.json();
+        window.allRecipes = allRecipes;
 
-        populateFilterOptions();
-        displayRecipes(allRecipes);
-        updateResultText(allRecipes.length);
+        //these have been added throughout so that prefrences.js could use the card builder
+        if (recipeGrid) {
+            populateFilterOptions();
+            displayRecipes(allRecipes);
+            updateResultText(allRecipes.length);
+        }
     } catch (error) {
         console.error("Recipe loading error:", error);
-        recipeGrid.innerHTML = `
-            <div class="loading-state">
-                <h3>We couldn't load the recipes.</h3>
-                <p>Open this project with Live Server and make sure data/recipes.json exists.</p>
-            </div>`;
-        resultCount.textContent = "Recipes unavailable";
+        if (recipeGrid) {
+            recipeGrid.innerHTML = `
+                <div class="loading-state">
+                    <h3>We couldn't load the recipes.</h3>
+                    <p>Open this project with Live Server and make sure data/recipes.json exists.</p>
+                </div>`;
+        }
+        if (resultCount) {
+            resultCount.textContent = "Recipes unavailable";
+        }
     }
 }
 
 // Fill the country, region, and cuisine dropdowns from the JSON data.
 function populateFilterOptions() {
+    if (!recipeGrid) return;
     populateSelect(countryFilter, "country", "All countries");
     populateSelect(regionFilter, "region", "All regions");
     populateSelect(cuisineFilter, "cuisine", "All cuisines");
@@ -104,7 +113,7 @@ function displayRecipes(recipes, targetGrid = recipeGrid) {
         const card = document.createElement("article");
         card.className = "recipe-card";
         if (targetGrid === recipeGrid) {
-            emptyState.classList.toggle("hidden", recipes.length !== 0);
+            emptyState?.classList.toggle("hidden", recipes.length !== 0);
             recipeGrid.classList.toggle("hidden", recipes.length === 0);
         }
         //added so the code knows what recipe is actually what.
@@ -298,11 +307,12 @@ mainNav.querySelectorAll("a").forEach(link => {
 // loadRecipes().then(() => {
 //     window.updateAllRatings();
 // });
-if (recipeGrid) {
+if (recipeGrid || document.getElementById("random-recipe-results")) {
     loadRecipes().then(() => {
-        window.updateAllRatings();
+        window.updateAllRatings?.();
     });
 }
 
 //widening the scope :)
 window.displayRecipes = displayRecipes;
+window.allRecipes = allRecipes;

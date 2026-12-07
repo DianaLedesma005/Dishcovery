@@ -12,7 +12,15 @@
 
   <link rel="stylesheet" href="css/explore.css">
   <link rel="stylesheet" href="css/preferences.css">
-  <script src="js/preferences.js" defer></script>
+  <!-- Recipe details dialog is populated by recipe-details.js -->
+  <dialog class="recipe-dialog" id="recipeDialog" aria-labelledby="detailTitle">
+    <button class="dialog-close" id="closeDialog" type="button" aria-label="Close recipe details">×</button>
+    <div class="dialog-content" id="dialogContent"></div>
+  </dialog>
+  <script src="js/recipe-details.js" defer></script>
+  <script src="js/favorites.js" defer></script>
+  <script src="js/explore.js" defer></script>
+  <script src="js/prefrences.js" defer></script>
 </head>
 
 <body>
@@ -40,7 +48,7 @@
     <div>
       <p class="eyebrow">
         <span class="eyebrow-line"></span>
-        YOUR DISHCOVERY PROFILE
+        YOUR DISHCOVERY, RANDOMIZED
       </p>
       <h1>Your food,<em> your preferences.</em></h1>
       <p>
@@ -55,103 +63,32 @@
     <aside class="settings-sidebar">
       <p class="sidebar-label">PERSONALIZATION</p>
 
-      <a href="#cuisine-settings" class="settings-nav active">
+      <a href="#diet-settings" class="settings-nav active">
         <span>01</span>
-        Cuisine preferences
-      </a>
-
-      <a href="#flavor-settings" class="settings-nav">
-        <span>02</span>
-        Favorite flavors
-      </a>
-
-      <a href="#diet-settings" class="settings-nav">
-        <span>03</span>
         Dietary preferences
       </a>
 
       <a href="#adventure-settings" class="settings-nav">
-        <span>04</span>
+        <span>02</span>
         Food adventurousness
       </a>
 
-      <p class="sidebar-label sidebar-label-spaced">RECOMMENDATIONS</p>
+      <p class="sidebar-label sidebar-label-spaced">DISCOVERY</p>
 
-      <a href="#recommendation-settings" class="settings-nav">
-        <span>05</span>
-        Recommendation settings
+      <a href="#random-recipes" class="settings-nav">
+        <span>03</span>
+        Discover recipes
       </a>
-
     </aside>
 
     <!-- Settings content -->
     <div class="settings-content">
 
-      <!-- Cuisine -->
-      <section class="settings-group" id="cuisine-settings">
-        <div class="settings-group-header">
-          <div>
-            <span class="settings-category">01 / TASTE PROFILE</span>
-            <h2>Cuisine preferences</h2>
-            <p>Which parts of the world would you like on your plate?</p>
-          </div>
-        </div>
-
-        <div class="settings-options choice-grid" id="cuisine-options">
-          <label class="choice-option">
-            <input type="checkbox" name="cuisine" value="Indian">
-            <span>Indian</span>
-          </label>
-
-          <label class="choice-option">
-            <input type="checkbox" name="cuisine" value="Italian">
-            <span>Italian</span>
-          </label>
-
-          <label class="choice-option">
-            <input type="checkbox" name="cuisine" value="Japanese">
-            <span>Japanese</span>
-          </label>
-
-          <label class="choice-option">
-            <input type="checkbox" name="cuisine" value="Mexican">
-            <span>Mexican</span>
-          </label>
-
-          <label class="choice-option">
-            <input type="checkbox" name="cuisine" value="Thai">
-            <span>Thai</span>
-          </label>
-
-          <label class="choice-option">
-            <input type="checkbox" name="cuisine" value="Lavantine">
-            <span>Lavantine</span>
-          </label>
-        </div>
-      </section>
-
-      <!-- Flavors -->
-      <section class="settings-group" id="flavor-settings">
-        <div class="settings-group-header">
-          <div>
-            <span class="settings-category">02 / FLAVOR PROFILE</span>
-            <h2>Your favorite flavors</h2>
-            <p>Tell us your favorite flavors.</p>
-          </div>
-        </div>
-        <div class="settings-options choice-grid" id="flavor-option">
-            <label class="choice-option">
-                <input type="checkbox" name="cuisine" value="placeholder">
-                <span>placeholder</span>
-            </label>
-        </div>
-      </section>
-
       <!-- Dietary Preferences -->
       <section class="settings-group" id="diet-settings">
         <div class="settings-group-header">
           <div>
-            <span class="settings-category">03 / DIETARY PROFILE</span>
+            <span class="settings-category">Step 1: Diet</span>
             <h2>Dietary preferences</h2>
             <p>Let us know how you prefer to eat.</p>
           </div>
@@ -186,7 +123,7 @@
       <section class="settings-group" id="adventure-settings">
       <div class="settings-group-header">
         <div>
-          <span class="settings-category">04 / DISCOVERY PROFILE</span>
+          <span class="settings-category">Step 2: Adventure</span>
           <h2>Food adventurousness</h2>
           <p>How adventurous are you when it comes to trying new foods?</p>
         </div>
@@ -225,64 +162,37 @@
       </div>
       </section>
 
-      
-<!-- Recommendation Settings -->
-<section class="settings-group" id="recommendation-settings">
+    <!-- Random Recipe Discovery -->
+<section class="settings-group" id="random-recipes">
 
   <div class="settings-group-header">
     <div>
-      <span class="settings-category">05 / PERSONALIZATION</span>
-      <h2>Recommendation settings</h2>
-      <p>Fine-tune how we choose your next favorite dish.</p>
+      <span class="settings-category">Step 3: Discover Recipes</span>
+      <h2>Something delicious, at random.</h2>
+      <p>
+        Let us surprise you with something new.
+        Recipes are selected based on your dietary preferences.
+      </p>
     </div>
   </div>
 
-  <div class="recommendation-settings">
-      <label class="toggle-option">
-        <span>
-          <strong>Prioritize my favorite cuisines</strong>
-          <small>Show more dishes from cuisines I enjoy.</small>
-        </span>
-        <input type="checkbox" id="prioritize-cuisines" checked>
-        <span class="toggle-slider"></span>
-      </label>
+  <div class="random-recipe-intro">
+    <div>
+      <h3>Feeling hungry?</h3>
+      <p>
+        Discover a few recipes you might love.
+        You never know what you'll find!
+      </p>
+    </div>
 
-      <label class="toggle-option">
-        <span>
-          <strong>Use my recipe ratings</strong>
-          <small>Learn from dishes I've rated in the past.</small>
-        </span>
-        <input type="checkbox" id="use-ratings" checked>
-        <span class="toggle-slider"></span>
-      </label>
+    <button id="shuffle-recipes" type="button">
+      <span>↻</span> Shuffle recipes
+    </button>
+  </div>
 
-      <label class="toggle-option">
-        <span>
-          <strong>Discover new cuisines</strong>
-          <small>Explore dishes outside my usual choices.</small>
-        </span>
-        <input type="checkbox" id="discover-new" checked>
-        <span class="toggle-slider"></span>
-      </label>
-
-      <label class="toggle-option">
-        <span>
-          <strong>Avoid previously disliked recipes</strong>
-          <small>Consider my low-rated dishes.</small>
-        </span>
-        <input type="checkbox" id="avoid-disliked" checked>
-        <span class="toggle-slider"></span>
-      </label>
-
-      <label class="toggle-option">
-        <span>
-          <strong>Include new flavor combinations</strong>
-          <small>Introduce me to flavors I haven't explored.</small>
-        </span>
-        <input type="checkbox" id="new-flavors">
-        <span class="toggle-slider"></span>
-      </label>
-
+  <div id="random-recipe-results" class="random-recipe-grid"
+       aria-live="polite">
+    <p>Loading delicious discoveries...</p>
   </div>
 </section>
 
