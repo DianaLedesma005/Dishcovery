@@ -1,0 +1,501 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken Tikka Masala",
+    "country": "India",
+    "region": "South Asia",
+    "cuisine": "Indian",
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "Indian curry served in a bowl",
+    "description": "Tender chicken simmered in a creamy, warmly spiced tomato sauce.",
+    "ingredients": [
+      "chicken",
+      "tomatoes",
+      "plain yogurt",
+      "garlic",
+      "ginger",
+      "cream",
+      "garam masala"
+    ],
+    "flavors": [
+      "spicy",
+      "savory",
+      "creamy"
+    ],
+    "dietaryTags": [
+      "gluten-free"
+    ],
+    "mealTypes": [
+      "dinner"
+    ],
+    "prepTime": 20,
+    "cookTime": 35,
+    "servings": 4,
+    "instructions": [
+      "Cut the chicken into bite-sized pieces.",
+      "Mix the chicken with yogurt, garlic, ginger, and garam masala. Let it marinate for at least 15 minutes.",
+      "Sear the chicken in a hot pan until lightly browned and cooked through. Set aside.",
+      "Cook the tomatoes and remaining spices until the sauce thickens.",
+      "Stir in the cream, return the chicken to the pan, and simmer until heated through.",
+      "Serve with rice or flatbread."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Vegetable Biryani",
+    "country": "India",
+    "region": "South Asia",
+    "cuisine": "Indian",
+    "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "A colorful rice dish with vegetables and spices",
+    "description": "Fragrant basmati rice layered with vegetables and aromatic spices.",
+    "ingredients": [
+      "basmati rice",
+      "carrots",
+      "peas",
+      "potatoes",
+      "onion",
+      "yogurt",
+      "biryani masala"
+    ],
+    "flavors": [
+      "savory",
+      "aromatic",
+      "mildly spicy"
+    ],
+    "dietaryTags": [
+      "vegetarian"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "prepTime": 20,
+    "cookTime": 35,
+    "servings": 4,
+    "instructions": [
+      "Rinse the basmati rice until the water runs mostly clear.",
+      "Chop the vegetables and slice the onion.",
+      "Saut\u00e9 the onion with biryani spices, then add the vegetables.",
+      "Add partially cooked rice and a little water or broth.",
+      "Cover and cook on low heat until the rice is tender.",
+      "Fluff gently and serve."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Margherita Pizza",
+    "country": "Italy",
+    "region": "Southern Europe",
+    "cuisine": "Italian",
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "Margherita pizza with basil and melted cheese",
+    "description": "A classic pizza topped with tomato, mozzarella, and fresh basil.",
+    "ingredients": [
+      "pizza dough",
+      "tomato sauce",
+      "mozzarella",
+      "fresh basil",
+      "olive oil"
+    ],
+    "flavors": [
+      "savory",
+      "fresh"
+    ],
+    "dietaryTags": [
+      "vegetarian"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 2,
+    "instructions": [
+      "Preheat the oven to its highest setting, ideally 475\u00b0F (245\u00b0C) or above.",
+      "Stretch the dough into a thin round.",
+      "Spread a thin layer of tomato sauce over the dough.",
+      "Add mozzarella and a drizzle of olive oil.",
+      "Bake until the crust is golden and the cheese is bubbling.",
+      "Finish with fresh basil before serving."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Mushroom Risotto",
+    "country": "Italy",
+    "region": "Southern Europe",
+    "cuisine": "Italian",
+    "image": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "Creamy risotto in a shallow bowl",
+    "description": "Creamy rice slowly cooked with mushrooms, stock, and Parmesan.",
+    "ingredients": [
+      "arborio rice",
+      "mushrooms",
+      "vegetable stock",
+      "onion",
+      "parmesan",
+      "butter"
+    ],
+    "flavors": [
+      "savory",
+      "earthy",
+      "creamy"
+    ],
+    "dietaryTags": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "prepTime": 10,
+    "cookTime": 30,
+    "servings": 4,
+    "instructions": [
+      "Warm the vegetable stock in a saucepan.",
+      "Saut\u00e9 chopped onion and mushrooms in butter until softened.",
+      "Add the rice and stir for one minute to lightly toast it.",
+      "Add warm stock one ladle at a time, stirring until absorbed before adding more.",
+      "Continue until the rice is creamy and tender but still has a slight bite.",
+      "Stir in Parmesan and serve immediately."
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Vegetable Sushi Rolls",
+    "country": "Japan",
+    "region": "East Asia",
+    "cuisine": "Japanese",
+    "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "Assorted sushi rolls arranged on a plate",
+    "description": "Sushi rice and crisp vegetables rolled in sheets of nori.",
+    "ingredients": [
+      "sushi rice",
+      "nori",
+      "cucumber",
+      "avocado",
+      "rice vinegar",
+      "carrot"
+    ],
+    "flavors": [
+      "fresh",
+      "savory"
+    ],
+    "dietaryTags": [
+      "vegan",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "prepTime": 30,
+    "cookTime": 20,
+    "servings": 3,
+    "instructions": [
+      "Rinse and cook the sushi rice according to its package directions.",
+      "Season the warm rice with rice vinegar and let it cool.",
+      "Slice cucumber, carrot, and avocado into thin strips.",
+      "Place a nori sheet on a bamboo mat and spread rice over it.",
+      "Arrange vegetables in a line and roll tightly.",
+      "Slice into bite-sized pieces and serve."
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Miso Ramen",
+    "country": "Japan",
+    "region": "East Asia",
+    "cuisine": "Japanese",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "Japanese ramen bowl with noodles and toppings",
+    "description": "A comforting noodle soup with a savory miso broth and vegetables.",
+    "ingredients": [
+      "ramen noodles",
+      "miso paste",
+      "vegetable broth",
+      "mushrooms",
+      "corn",
+      "green onion",
+      "soy sauce"
+    ],
+    "flavors": [
+      "savory",
+      "umami"
+    ],
+    "dietaryTags": [
+      "vegetarian"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 2,
+    "instructions": [
+      "Bring the vegetable broth to a gentle simmer.",
+      "Whisk miso paste with a little warm broth until smooth, then stir it into the pot.",
+      "Add mushrooms and simmer until tender.",
+      "Cook the ramen noodles separately according to package directions.",
+      "Divide noodles between bowls and pour the broth over them.",
+      "Top with corn and sliced green onion."
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Chicken Tacos",
+    "country": "Mexico",
+    "region": "North America",
+    "cuisine": "Mexican",
+    "image": "https://images.unsplash.com/photo-1551506041-6a3f6f7d7f4b?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "Soft tacos filled with chicken and fresh toppings",
+    "description": "Seasoned chicken tucked into warm tortillas with fresh toppings.",
+    "ingredients": [
+      "chicken",
+      "corn tortillas",
+      "lime",
+      "tomato",
+      "lettuce",
+      "avocado",
+      "chili powder"
+    ],
+    "flavors": [
+      "spicy",
+      "fresh",
+      "savory"
+    ],
+    "dietaryTags": [
+      "gluten-free"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 4,
+    "instructions": [
+      "Season the chicken with chili powder, salt, and lime juice.",
+      "Cook the chicken in a skillet until fully cooked, then slice or shred it.",
+      "Warm the tortillas in a dry pan.",
+      "Prepare the tomato, lettuce, and avocado toppings.",
+      "Fill each tortilla with chicken and toppings.",
+      "Serve with extra lime."
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Black Bean Quesadillas",
+    "country": "Mexico",
+    "region": "North America",
+    "cuisine": "Mexican",
+    "image": "https://images.unsplash.com/photo-1618040996337-56904b7850b9?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "Golden quesadillas cut into wedges",
+    "description": "Crisp tortillas filled with black beans, vegetables, and melted cheese.",
+    "ingredients": [
+      "flour tortillas",
+      "black beans",
+      "cheddar cheese",
+      "bell pepper",
+      "onion",
+      "cumin"
+    ],
+    "flavors": [
+      "savory",
+      "mildly spicy"
+    ],
+    "dietaryTags": [
+      "vegetarian"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "prepTime": 10,
+    "cookTime": 12,
+    "servings": 2,
+    "instructions": [
+      "Drain and rinse the black beans.",
+      "Mash half of the beans and mix with the whole beans, chopped pepper, onion, cumin, and cheese.",
+      "Spread the filling over half of each tortilla and fold.",
+      "Cook in a lightly oiled skillet until golden on both sides and the cheese melts.",
+      "Cut into wedges and serve."
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Pad Thai",
+    "country": "Thailand",
+    "region": "Southeast Asia",
+    "cuisine": "Thai",
+    "image": "https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "Pad Thai noodles with lime and peanuts",
+    "description": "Stir-fried rice noodles with a tangy, savory sauce and crunchy toppings.",
+    "ingredients": [
+      "rice noodles",
+      "tofu",
+      "eggs",
+      "bean sprouts",
+      "peanuts",
+      "lime",
+      "tamarind sauce"
+    ],
+    "flavors": [
+      "sweet",
+      "sour",
+      "savory"
+    ],
+    "dietaryTags": [
+      "vegetarian"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "prepTime": 20,
+    "cookTime": 15,
+    "servings": 2,
+    "instructions": [
+      "Soak the rice noodles according to package directions.",
+      "Mix tamarind sauce with lime juice and a little sugar.",
+      "Cook tofu in a hot skillet until golden.",
+      "Push tofu aside and scramble the eggs in the pan.",
+      "Add noodles and sauce, tossing until coated and tender.",
+      "Fold in bean sprouts and top with crushed peanuts."
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Green Curry Vegetables",
+    "country": "Thailand",
+    "region": "Southeast Asia",
+    "cuisine": "Thai",
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "Thai green curry with vegetables",
+    "description": "Vegetables simmered in a fragrant coconut milk and green curry sauce.",
+    "ingredients": [
+      "green curry paste",
+      "coconut milk",
+      "broccoli",
+      "bell pepper",
+      "zucchini",
+      "basil",
+      "rice"
+    ],
+    "flavors": [
+      "spicy",
+      "creamy",
+      "aromatic"
+    ],
+    "dietaryTags": [
+      "vegan",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 4,
+    "instructions": [
+      "Chop the vegetables into bite-sized pieces.",
+      "Warm a spoonful of coconut milk in a pan and stir in the green curry paste.",
+      "Add the remaining coconut milk and bring to a gentle simmer.",
+      "Add the vegetables and cook until tender but still bright.",
+      "Stir in fresh basil and adjust seasoning.",
+      "Serve over cooked rice."
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Falafel Wraps",
+    "country": "Lebanon",
+    "region": "Western Asia",
+    "cuisine": "Levantine",
+    "image": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "Falafel wrap with vegetables and sauce",
+    "description": "Herby chickpea falafel served in flatbread with crisp vegetables.",
+    "ingredients": [
+      "chickpeas",
+      "parsley",
+      "garlic",
+      "cumin",
+      "flatbread",
+      "lettuce",
+      "tomato",
+      "tahini"
+    ],
+    "flavors": [
+      "savory",
+      "herbal"
+    ],
+    "dietaryTags": [
+      "vegan",
+      "vegetarian"
+    ],
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "prepTime": 20,
+    "cookTime": 15,
+    "servings": 4,
+    "instructions": [
+      "Drain the chickpeas thoroughly.",
+      "Pulse chickpeas with parsley, garlic, cumin, and salt until crumbly but cohesive.",
+      "Shape the mixture into small patties.",
+      "Pan-fry in a little oil until browned and heated through.",
+      "Spread tahini sauce over flatbread.",
+      "Add falafel and vegetables, then wrap."
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Shakshuka",
+    "country": "Tunisia",
+    "region": "North Africa",
+    "cuisine": "North African",
+    "image": "https://images.unsplash.com/photo-1590412200988-a436970781fa?auto=format&fit=crop&w=1000&q=85",
+    "imageAlt": "Shakshuka eggs cooked in tomato and pepper sauce",
+    "description": "Eggs gently cooked in a spiced tomato and pepper sauce.",
+    "ingredients": [
+      "eggs",
+      "tomatoes",
+      "bell pepper",
+      "onion",
+      "garlic",
+      "paprika",
+      "cumin"
+    ],
+    "flavors": [
+      "savory",
+      "spicy"
+    ],
+    "dietaryTags": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "mealTypes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 3,
+    "instructions": [
+      "Chop the onion and bell pepper and mince the garlic.",
+      "Saut\u00e9 the vegetables until softened.",
+      "Add tomatoes, paprika, cumin, and chili to taste.",
+      "Simmer until the sauce thickens slightly.",
+      "Make small wells in the sauce and crack an egg into each one.",
+      "Cover and cook until the egg whites are set. Serve warm."
+    ]
+  }
+]
