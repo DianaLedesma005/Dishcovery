@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Preferences | Dishcovery</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/explore.css">
+  <link rel="stylesheet" href="css/preferences.css">
+
+  <script src="js/favorites.js" defer></script>
+  <script src="js/explore.js" defer></script>
+  <script src="js/recipe-details.js" defer></script>
+  <script src="js/preferences.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+
+    <a class="brand" href="explore.html#home" aria-label="Dishcovery home">
+      <span class="brand-mark">D</span>
+      <span>Dishcovery</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link" href="explore.html#home">Home</a>
+      <a class="nav-link" href="explore.html#explore">Explore</a>
+      <a class="nav-link" href="explore.html#cuisines">Cuisines</a>
+      <a class="nav-link" href="favorites.html">Favorites</a>
+      <a class="nav-link" href="planner.html">Meal Planner</a>
+      <a class="nav-link active" href="preferences.html">My Preferences</a>
+    </nav>
+
+    <a class="header-cta" href="explore.html#explore">
+      Find a dish <span aria-hidden="true">↗</span>
+    </a>
+
+    <button
+      class="mobile-menu-button"
+      id="mobileMenuButton"
+      type="button"
+      aria-label="Toggle navigation"
+      aria-expanded="false">
+      ☰
+    </button>
+
+  </header>
+
+  <main class="settings-page">
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="settings-intro">
+      <div>
+        <p class="eyebrow">
+          <span class="eyebrow-line"></span>
+          YOUR DISHCOVERY, RANDOMIZED
+        </p>
+
+        <h1>Your food,<em> your preferences.</em></h1>
+
+        <p>
+          Customize your taste profile to find recipes you'll love.
+        </p>
+      </div>
+    </section>
+
+    <div class="settings-container">
+
+      <!-- SIDEBAR -->
+      <aside class="settings-sidebar">
+
+        <p class="sidebar-label">PERSONALIZATION</p>
+
+        <a href="#diet-settings" class="settings-nav active">
+          <span>01</span>
+          Dietary preferences
+        </a>
+
+        <a href="#adventure-settings" class="settings-nav">
+          <span>02</span>
+          Food adventurousness
+        </a>
+
+        <p class="sidebar-label sidebar-label-spaced">DISCOVERY</p>
+
+        <a href="#random-recipes" class="settings-nav">
+          <span>03</span>
+          Discover recipes
+        </a>
+
+      </aside>
+
+      <!-- SETTINGS CONTENT -->
+      <div class="settings-content">
+
+        <!-- DIETARY PREFERENCES -->
+        <section class="settings-group" id="diet-settings">
+
+          <div class="settings-group-header">
+            <div>
+              <span class="settings-category">Step 1: Diet</span>
+              <h2>Dietary preferences</h2>
+              <p>Let us know how you prefer to eat.</p>
+            </div>
+          </div>
+
+          <div class="settings-options choice-grid" id="diet-options">
+
+            <label class="choice-option">
+              <input type="checkbox" name="diet" value="Vegetarian">
+              <span>Vegetarian</span>
+            </label>
+
+            <label class="choice-option">
+              <input type="checkbox" name="diet" value="Vegan">
+              <span>Vegan</span>
+            </label>
+
+            <label class="choice-option">
+              <input type="checkbox" name="diet" value="Gluten-Free">
+              <span>Gluten-free</span>
+            </label>
+
+            <label class="choice-option">
+              <input type="checkbox" name="diet" value="No Restrictions">
+              <span>No restrictions</span>
+            </label>
+
+          </div>
+
+        </section>
+
+        <!-- FOOD ADVENTUROUSNESS -->
+        <section class="settings-group" id="adventure-settings">
+
+          <div class="settings-group-header">
+            <div>
+              <span class="settings-category">Step 2: Adventure</span>
+              <h2>Food adventurousness</h2>
+              <p>How adventurous are you when it comes to trying new foods?</p>
+            </div>
+          </div>
+
+          <div class="choice-options">
+
+            <label class="choice-option">
+              <input type="radio" name="adventurousness" value="Familiar" checked>
+              <span class="adventure-card">
+                <strong>Keep it familiar</strong>
+              </span>
+            </label>
+
+            <label class="choice-option">
+              <input type="radio" name="adventurousness" value="Balanced">
+              <span class="adventure-card">
+                <strong>A little curious</strong>
+              </span>
+            </label>
+
+            <label class="choice-option">
+              <input type="radio" name="adventurousness" value="Adventurous">
+              <span class="adventure-card">
+                <strong>Quite adventurous</strong>
+              </span>
+            </label>
+
+            <label class="choice-option">
+              <input type="radio" name="adventurousness" value="Very Adventurous">
+              <span class="adventure-card">
+                <strong>I'll try anything!</strong>
+              </span>
+            </label>
+
+          </div>
+
+        </section>
+
+        <!-- RANDOM RECIPE DISCOVERY -->
+        <section class="settings-group" id="random-recipes">
+
+          <div class="settings-group-header">
+            <div>
+              <span class="settings-category">Step 3: Discover Recipes</span>
+              <h2>Something delicious, at random.</h2>
+
+              <p>
+                Let us surprise you with something new.
+                Recipes are selected based on your dietary preferences.
+              </p>
+            </div>
+          </div>
+
+          <div class="random-recipe-intro">
+
+            <div>
+              <h3>Feeling hungry?</h3>
+
+              <p>
+                Discover a few recipes you might love.
+                You never know what you'll find!
+              </p>
+            </div>
+
+            <button id="shuffle-recipes" type="button">
+              <span>↻</span> Shuffle recipes
+            </button>
+
+          </div>
+
+          <div
+            id="random-recipe-results"
+            class="random-recipe-grid"
+            aria-live="polite">
+
+            <p>Loading delicious discoveries...</p>
+
+          </div>
+
+        </section>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <a href="explore.html#home" class="brand brand-footer">
+      <span class="brand-mark">D</span>
+      <span>Dishcovery</span>
+    </a>
+
+    <p>ITC 320 Final Project - Group 2</p>
+
+  </footer>
+
+  <!-- RECIPE DETAILS DIALOG -->
+  <dialog
+    class="recipe-dialog"
+    id="recipeDialog"
+    aria-labelledby="detailTitle">
+
+    <button
+      class="dialog-close"
+      id="closeDialog"
+      type="button"
+      aria-label="Close recipe details">
+      ×
+    </button>
+
+    <div class="dialog-content" id="dialogContent"></div>
+
+  </dialog>
+
+  <!-- NOTIFICATION TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
